@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Brewn Café — Vishnupuri, Kanpur
+# Static site. Add a Sitemap line here once the domain is live.
